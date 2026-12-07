@@ -1,2 +1,2 @@
-echo streamlit
-echo matplotlib
+streamlit
+matplotlib
