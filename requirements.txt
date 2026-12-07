@@ -1,0 +1,2 @@
+echo streamlit
+echo matplotlib
